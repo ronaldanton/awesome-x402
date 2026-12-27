@@ -6,6 +6,7 @@
 
 ## Contents
 
+- [AgentPay](https://agentpay.help) — 72 pay-per-call APIs for agents (rug verdicts, insurance analysis, lead scoring, wallet risk, weather, gas data, geocoding, ENS) · x402 · USDC on Base · no API keys
 - [🎯 Quick Start - Become an x402 Champion](#-quick-start---become-an-x402-champion)
 - [📚 Official Resources](#-official-resources)
 - [📖 Protocol Documentation](#-protocol-documentation)
